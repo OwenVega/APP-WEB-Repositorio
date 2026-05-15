@@ -6,7 +6,7 @@ namespace UESAN.SHOPPING.CORE.infrastructure.Repositories
 {
     public interface ICategoryRepository
     {
-        Task InsertCategory(Category category);
+        Task CreateCategory(Category category);
         Task DeleteCategory(int id);
         Task<IEnumerable<Category>> GetCategoriesAsync();
         Task<Category> GetCategoryById(int id);

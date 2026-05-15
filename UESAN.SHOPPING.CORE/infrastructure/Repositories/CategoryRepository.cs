@@ -26,7 +26,7 @@ namespace UESAN.SHOPPING.CORE.infrastructure.Repositories
         }
 
         // InsertCategory: Inserta una nueva categoría en la base de datos.
-        public async Task InsertCategory(Category category)
+        public async Task CreateCategory(Category category)
         {
             if (category == null) throw new ArgumentNullException(nameof(category));
 
